@@ -9,14 +9,15 @@ debt and state price levels complicate that pattern.
 
 ## Run the app
 
-Python **3.12** was used for testing. Download or clone the repository, then open
+Use **Python 3.12**, which was used for testing; install it first if needed.
+Download or clone the repository, then open
 a terminal **inside the `Final` folder**. Installing into a virtual environment
 keeps these packages separate from other projects.
 
 macOS or Linux:
 
 ```bash
-python3 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m shiny run --launch-browser app.py
@@ -41,10 +42,54 @@ The assignment-named entry point works too:
 python -m shiny run --launch-browser Team6_Verissimo_Yamamoto_Joshi_Final.py
 ```
 
-No API key, source-data download, or login is needed **after installing the
-packages**. The 51-row snapshot, held-out predictions, and map geometry are local.
+No source API key or source-data download is needed **after installing the
+packages**. The app has no separate login, but GitHub still requires authentication
+for a private Codespaces preview. The 51-row snapshot, held-out predictions,
+and map geometry are local.
 Do not upload only the main Python file: it needs `analysis.py`, `charts.py`,
 `requirements.txt`, `data/`, and `www/` beside it.
+
+## Run in GitHub Codespaces
+
+Select the repository's **master** branch, then choose **Code > Codespaces >
+Create codespace on master**. In a terminal at the repository root, run:
+
+```bash
+cd Final
+sudo apt-get update
+sudo apt-get install -y python3.12-venv
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python verify_app.py
+SHINY_WEBSOCKET_ALLOWED_ORIGINS='http://localhost:8000' python -m shiny run --host 0.0.0.0 --port 8000 app.py
+```
+
+The `apt-get` commands above are for the Ubuntu Codespaces image, not for macOS
+or Windows. Use Python 3.12 rather than a newer default interpreter.
+
+Open the forwarded **8000** link from **Ports**. Keep **Change Port Protocol**
+set to **HTTP** and **Port Visibility** set to **Private**. The browser-facing
+link still uses HTTPS. Sign in to GitHub if prompted. A private preview is
+accessible only to the owner of that Codespace; the instructor should run a
+download locally or create their own Codespace from this repository.
+
+**Why the extra launch setting?** In our tested Codespace, the proxy rewrote the
+WebSocket origin to `http://localhost:8000`. Shiny's origin check returned
+HTTP 403, so the overview loaded but the charts and table stayed on loading
+spinners. Allowing that exact origin resolved the connection problem. The
+setting applies only to the launched process, keeps origin validation enabled,
+and does not make the preview public. If you use another port, update both
+`localhost:8000` and `--port 8000`. Do not disable origin checking or allow
+wildcard origins.
+
+See [Posit's reverse-proxy guidance](https://docs.posit.co/announcements/posts/PSA-2026-0006.html)
+and [GitHub's port-forwarding instructions](https://docs.github.com/en/codespaces/developing-in-a-codespace/forwarding-ports-in-your-codespace).
+
+Keep the server running while testing. When finished, press Ctrl+C and stop the
+Codespace from the GitHub Codespaces dashboard. Closing its browser tab alone
+does not immediately stop the Codespace. The preview link is temporary; submit
+the GitHub `Final` folder link to Canvas, not the preview address.
 
 ## What is in the app?
 
