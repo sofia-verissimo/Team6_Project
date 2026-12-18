@@ -1,0 +1,193 @@
+Model,region,row,observed,predicted
+Part 1 linear,Midwest,11,13.0,16.82456752134876
+Part 1 linear,Midwest,12,16.9,17.203774658752668
+Part 1 linear,Midwest,13,14.9,17.098216317450262
+Part 1 linear,Midwest,14,15.9,17.73091009487615
+Part 1 linear,Midwest,20,17.0,17.159630400535214
+Part 1 linear,Midwest,21,14.0,16.163614030503332
+Part 1 linear,Midwest,23,17.5,16.929581556979404
+Part 1 linear,Midwest,25,13.4,16.410378586898805
+Part 1 linear,Midwest,32,12.6,17.044549996398917
+Part 1 linear,Midwest,33,17.0,17.834713748090415
+Part 1 linear,Midwest,39,13.8,16.214407633054794
+Part 1 linear,Midwest,46,17.2,16.7916076620487
+Interaction + RPP,Midwest,11,13.0,16.595148170802773
+Interaction + RPP,Midwest,12,16.9,17.373603891526926
+Interaction + RPP,Midwest,13,14.9,17.834971420493982
+Interaction + RPP,Midwest,14,15.9,18.440962135754503
+Interaction + RPP,Midwest,20,17.0,17.054182324301898
+Interaction + RPP,Midwest,21,14.0,16.292016491899957
+Interaction + RPP,Midwest,23,17.5,17.47315451814341
+Interaction + RPP,Midwest,25,13.4,17.274041376786727
+Interaction + RPP,Midwest,32,12.6,17.889270263443283
+Interaction + RPP,Midwest,33,17.0,18.251313894401083
+Interaction + RPP,Midwest,39,13.8,17.33189124224253
+Interaction + RPP,Midwest,46,17.2,17.06546131339337
+Part 1 forest,Midwest,11,13.0,15.563202610741735
+Part 1 forest,Midwest,12,16.9,17.28520555986089
+Part 1 forest,Midwest,13,14.9,16.63408576629662
+Part 1 forest,Midwest,14,15.9,16.636197193064298
+Part 1 forest,Midwest,20,17.0,16.678447747371102
+Part 1 forest,Midwest,21,14.0,15.563202610741735
+Part 1 forest,Midwest,23,17.5,16.585078649108258
+Part 1 forest,Midwest,25,13.4,15.64277850359888
+Part 1 forest,Midwest,32,12.6,15.603771360741735
+Part 1 forest,Midwest,33,17.0,16.6391760440744
+Part 1 forest,Midwest,39,13.8,15.563202610741735
+Part 1 forest,Midwest,46,17.2,16.701046941926553
+Updated forest,Midwest,11,13.0,15.620332755498023
+Updated forest,Midwest,12,16.9,16.3261812254298
+Updated forest,Midwest,13,14.9,18.20649074498344
+Updated forest,Midwest,14,15.9,18.20468657831677
+Updated forest,Midwest,20,17.0,16.191438585207536
+Updated forest,Midwest,21,14.0,15.622107755498023
+Updated forest,Midwest,23,17.5,18.188902054507246
+Updated forest,Midwest,25,13.4,17.548370216900402
+Updated forest,Midwest,32,12.6,17.547547597852784
+Updated forest,Midwest,33,17.0,16.703795311825004
+Updated forest,Midwest,39,13.8,17.513197597852788
+Updated forest,Midwest,46,17.2,16.241256523579363
+Part 1 linear,Northeast,17,16.4,16.15121829332672
+Part 1 linear,Northeast,19,13.3,14.036208302517274
+Part 1 linear,Northeast,27,15.0,14.897391966020544
+Part 1 linear,Northeast,28,13.2,14.820692649758337
+Part 1 linear,Northeast,30,14.2,14.567076907549156
+Part 1 linear,Northeast,36,16.0,15.864718109621382
+Part 1 linear,Northeast,37,14.5,15.905321277495553
+Part 1 linear,Northeast,42,15.1,15.824129993827322
+Interaction + RPP,Northeast,17,16.4,16.16422208475467
+Interaction + RPP,Northeast,19,13.3,14.134197397465162
+Interaction + RPP,Northeast,27,15.0,15.111660825868727
+Interaction + RPP,Northeast,28,13.2,15.173754791517712
+Interaction + RPP,Northeast,30,14.2,14.594364207212633
+Interaction + RPP,Northeast,36,16.0,15.976509961759575
+Interaction + RPP,Northeast,37,14.5,16.029753066279802
+Interaction + RPP,Northeast,42,15.1,15.914304347185588
+Part 1 forest,Northeast,17,16.4,16.6924303367863
+Part 1 forest,Northeast,19,13.3,13.861622692329142
+Part 1 forest,Northeast,27,15.0,15.323321704939344
+Part 1 forest,Northeast,28,13.2,15.420830704273344
+Part 1 forest,Northeast,30,14.2,13.691214141414145
+Part 1 forest,Northeast,36,16.0,14.543379473048413
+Part 1 forest,Northeast,37,14.5,15.420222645665284
+Part 1 forest,Northeast,42,15.1,14.90966413160989
+Updated forest,Northeast,17,16.4,16.756966991342
+Updated forest,Northeast,19,13.3,13.997100865800865
+Updated forest,Northeast,27,15.0,15.370037012987025
+Updated forest,Northeast,28,13.2,15.437195887445894
+Updated forest,Northeast,30,14.2,13.849090746753241
+Updated forest,Northeast,36,16.0,14.466803445165942
+Updated forest,Northeast,37,14.5,15.424662355699857
+Updated forest,Northeast,42,15.1,14.981992730880238
+Part 1 linear,South,0,18.0,16.821671484137163
+Part 1 linear,South,3,19.9,16.508811817820334
+Part 1 linear,South,6,16.1,16.434734998604895
+Part 1 linear,South,7,13.3,11.223753802243026
+Part 1 linear,South,8,15.6,15.74374788125483
+Part 1 linear,South,9,16.1,16.54664667715224
+Part 1 linear,South,15,18.4,16.605851646335065
+Part 1 linear,South,16,19.8,16.568621893637925
+Part 1 linear,South,18,14.2,15.481768980546331
+Part 1 linear,South,22,13.5,17.494005497277065
+Part 1 linear,South,31,14.7,16.326101612346033
+Part 1 linear,South,34,18.6,16.31069212233762
+Part 1 linear,South,38,15.2,16.95618902199139
+Part 1 linear,South,40,15.7,15.585348948406546
+Part 1 linear,South,43,15.7,15.392905807031038
+Part 1 linear,South,45,19.3,16.888491923562434
+Interaction + RPP,South,0,18.0,16.886272527401225
+Interaction + RPP,South,3,19.9,16.54360895120751
+Interaction + RPP,South,6,16.1,16.505799968315262
+Interaction + RPP,South,7,13.3,7.595188247237329
+Interaction + RPP,South,8,15.6,16.077163823679598
+Interaction + RPP,South,9,16.1,16.570894562338164
+Interaction + RPP,South,15,18.4,16.93161631917195
+Interaction + RPP,South,16,19.8,16.266794176996004
+Interaction + RPP,South,18,14.2,16.07102936323271
+Interaction + RPP,South,22,13.5,17.07550628869155
+Interaction + RPP,South,31,14.7,16.18743082092957
+Interaction + RPP,South,34,18.6,16.069834172775508
+Interaction + RPP,South,38,15.2,16.435371392648065
+Interaction + RPP,South,40,15.7,15.743469178220499
+Interaction + RPP,South,43,15.7,15.575621309343322
+Interaction + RPP,South,45,19.3,17.32162437628119
+Part 1 forest,South,0,18.0,16.66720137778887
+Part 1 forest,South,3,19.9,16.66720137778887
+Part 1 forest,South,6,16.1,16.336371289821304
+Part 1 forest,South,7,13.3,13.559036476023984
+Part 1 forest,South,8,15.6,15.071815927128444
+Part 1 forest,South,9,16.1,16.841270443445445
+Part 1 forest,South,15,18.4,16.66720137778887
+Part 1 forest,South,16,19.8,16.843289382839384
+Part 1 forest,South,18,14.2,15.113826443001457
+Part 1 forest,South,22,13.5,16.841270443445445
+Part 1 forest,South,31,14.7,16.33887545648797
+Part 1 forest,South,34,18.6,16.66720137778887
+Part 1 forest,South,38,15.2,16.732787671356423
+Part 1 forest,South,40,15.7,17.018247713397724
+Part 1 forest,South,43,15.7,15.108265133477651
+Part 1 forest,South,45,19.3,16.66720137778887
+Updated forest,South,0,18.0,16.61244722222222
+Updated forest,South,3,19.9,16.61244722222222
+Updated forest,South,6,16.1,16.3714292929293
+Updated forest,South,7,13.3,13.579452156177158
+Updated forest,South,8,15.6,15.066994696969704
+Updated forest,South,9,16.1,16.6748165945166
+Updated forest,South,15,18.4,16.61244722222222
+Updated forest,South,16,19.8,16.823278174603175
+Updated forest,South,18,14.2,15.068867316017325
+Updated forest,South,22,13.5,16.832253174603178
+Updated forest,South,31,14.7,16.51090892857144
+Updated forest,South,34,18.6,16.61244722222222
+Updated forest,South,38,15.2,16.786495634920644
+Updated forest,South,40,15.7,16.959612427849933
+Updated forest,South,43,15.7,15.12212683982685
+Updated forest,South,45,19.3,16.61244722222222
+Part 1 linear,West,1,15.7,14.992969959440805
+Part 1 linear,West,2,14.2,16.017671058728638
+Part 1 linear,West,4,14.9,13.95863818635321
+Part 1 linear,West,5,15.2,14.310001020504115
+Part 1 linear,West,10,15.6,16.384975583410014
+Part 1 linear,West,24,16.3,15.731313716988481
+Part 1 linear,West,26,18.1,15.561807172302599
+Part 1 linear,West,29,18.2,16.84786162481666
+Part 1 linear,West,35,19.0,15.588528905997874
+Part 1 linear,West,41,15.5,15.827694657664866
+Part 1 linear,West,44,16.3,14.150983256212298
+Part 1 linear,West,47,15.4,13.9168840530836
+Interaction + RPP,West,1,15.7,14.944126192684454
+Interaction + RPP,West,2,14.2,16.10461443054657
+Interaction + RPP,West,4,14.9,13.804345276711597
+Interaction + RPP,West,5,15.2,14.181352711146747
+Interaction + RPP,West,10,15.6,16.586094162127004
+Interaction + RPP,West,24,16.3,15.7795406854424
+Interaction + RPP,West,26,18.1,15.577851426288918
+Interaction + RPP,West,29,18.2,16.93591221556233
+Interaction + RPP,West,35,19.0,15.59666792183502
+Interaction + RPP,West,41,15.5,15.896515983709122
+Interaction + RPP,West,44,16.3,14.039300086622735
+Interaction + RPP,West,47,15.4,13.872432006937755
+Part 1 forest,West,1,15.7,14.488819921744913
+Part 1 forest,West,2,14.2,15.47260333277832
+Part 1 forest,West,4,14.9,14.619153787878785
+Part 1 forest,West,5,15.2,14.689129581529578
+Part 1 forest,West,10,15.6,16.16504985569985
+Part 1 forest,West,24,16.3,15.584903819791311
+Part 1 forest,West,26,18.1,15.437348038766775
+Part 1 forest,West,29,18.2,16.475745815989555
+Part 1 forest,West,35,19.0,15.531572939560428
+Part 1 forest,West,41,15.5,15.589452485014974
+Part 1 forest,West,44,16.3,14.351893298368289
+Part 1 forest,West,47,15.4,14.304703432678417
+Updated forest,West,1,15.7,14.528893145743139
+Updated forest,West,2,14.2,15.4720108960484
+Updated forest,West,4,14.9,14.583108820346315
+Updated forest,West,5,15.2,14.700639772727268
+Updated forest,West,10,15.6,15.999017678155186
+Updated forest,West,24,16.3,15.500255142080153
+Updated forest,West,26,18.1,15.40893838522589
+Updated forest,West,29,18.2,16.13276113053614
+Updated forest,West,35,19.0,15.488428266178273
+Updated forest,West,41,15.5,15.542057324619835
+Updated forest,West,44,16.3,14.359848899711395
+Updated forest,West,47,15.4,14.3975231060606

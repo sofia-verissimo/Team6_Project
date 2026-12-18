@@ -1,0 +1,38 @@
+{
+  "analysis_year": 2024,
+  "retrieval_date_new_sources": "2026-12-10 America/Los_Angeles",
+  "submitted_part1_sha256": "b7f71b4a2c3b1392c04444f29409b31e1a5f3fdb8d2cb9664f8acc41fb0ff175",
+  "state_inputs_sha256": "f0a64a1786ea2f40ca39b610bdb864439d49a039b57e60931da9db38b392974c",
+  "sources": [
+    {
+      "file": "brfss_mental_health.csv",
+      "url": "https://data.cdc.gov/resource/5eh7-pjx8.csv?$limit=50000",
+      "sha256": "b96cd6bf58f48c62cc913ed4afe685e6a63d5440214e40a873229ba247579179",
+      "notes": "Original Part 1 source snapshot; year 2024, mental-health question, Total/Total"
+    },
+    {
+      "file": "BEA_SAINC.zip",
+      "url": "https://apps.bea.gov/regional/zip/SAINC.zip",
+      "sha256": "cb28a9a200c71b48e283c4e4e6ef1b18524cb6c1edc31d7b768862c766ff770f",
+      "notes": "Original Part 1 source snapshot; SAINC1 lines 2 and 3, 2024"
+    },
+    {
+      "file": "household-debt-by-state.zip",
+      "url": "https://www.federalreserve.gov/releases/z1/dataviz/download/zips/household-debt-by-state.zip",
+      "sha256": "e8fb3dd9a21ce13fd47f2177e06659d824d3417cceee094247d9e303ab70fdad",
+      "notes": "Original Part 1 source snapshot; 2024 Q4; finite interval midpoint"
+    },
+    {
+      "file": "SARPP.zip",
+      "url": "https://apps.bea.gov/regional/zip/SARPP.zip",
+      "sha256": "41de98591cd98b9b89127f576c62ccfc39a23847ade62b97d2db33997bfb492e",
+      "notes": "Retrieved December 10, 2026 (Pacific time); SARPP_STATE line 1, 2024; December 2026 vintage"
+    }
+  ],
+  "map_geometry": {
+    "file": "www/usa_110m.json",
+    "url": "https://cdn.plot.ly/un/usa_110m.json",
+    "sha256": "fc83e70129aa4911c0ab6e42faadd854e4ec1da71a095785c294e999e34c4d58"
+  },
+  "note": "Inherited Part 2 source vintages. The original raw downloads are not bundled in this app; normalized inputs and validation predictions are bundled."
+}

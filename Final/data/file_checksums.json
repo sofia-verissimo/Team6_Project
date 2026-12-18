@@ -1,0 +1,8 @@
+{
+  "data/cluster_diagnostics.csv": "5045b0ad20ae91a42b2f0e871c317151af668d5c71939e5e70cf99de9d7608c1",
+  "data/heldout_predictions.csv": "fe8098e494488e68aaf15d9f6bd25d0a88c23f5769272154a1202a634f9788c6",
+  "data/region_holdout_predictions.csv": "fcfe1578ce37708ada50f5078238f26087e8f5106e202fb04a4a7e40a1a4906b",
+  "data/source_manifest.json": "f958fb36b9bcbb45578c0febff2072d35ac792c38b46c6d0a7580ae7ed14628a",
+  "data/state_inputs_2024.csv": "f0a64a1786ea2f40ca39b610bdb864439d49a039b57e60931da9db38b392974c",
+  "www/usa_110m.json": "fc83e70129aa4911c0ab6e42faadd854e4ec1da71a095785c294e999e34c4d58"
+}
