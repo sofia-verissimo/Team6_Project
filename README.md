@@ -1,19 +1,21 @@
-# Team6_Project
-DATA 422 Team 6 - Income, Household Debt, and Mental Health
+# Income, Debt, and Mental Health
 
+DATA 422 · Team 6  
 Sofia Verissimo, Christine Yamamoto, and Ananay Joshi
 
-## Final Shiny application
+## About the project
 
-The complete Python Shiny application is in [Final](Final/README.md). Keep the entire folder together, including `data/` and `www/`; uploading or downloading only the main Python file is not enough.
+Our main question is whether states with higher incomes tend to report less frequent mental distress. We also included household debt and state price levels because income alone might not give us the full picture.
 
-The application includes an overview, interactive state visualizations, model comparisons, and a searchable data table. State-level associations do not establish causation or describe an individual person's mental health.
+Our analysis uses multiple linear regression, random forest regression, and K-means clustering with data from 2024. The Shiny app brings the results together in four tabs: Overview, Explore states, Compare models, and Data table. You can compare states, switch between nominal and price-adjusted income, look at the model results, and filter the data.
 
-## Run in GitHub Codespaces
+These are comparisons between states, not individual people, so we cannot say that a certain income causes better or worse mental health.
 
-1. Select the `master` branch on this repository.
-2. Click **Code > Codespaces > Create codespace on master**.
-3. In the Codespaces terminal, run the commands below. Use **Python 3.12**, which was used for testing; do not use the default `python3` if it points to a different version. The two `apt-get` commands install the virtual-environment support in the Ubuntu Codespaces image.
+## Running the app
+
+All of the app files are in [Final](https://github.com/sofia-verissimo/Team6_Project/tree/master/Final). The folder includes the code, data, and map files needed to run it.
+
+We tested the app with **Python 3.12** in GitHub Codespaces. On the `master` branch, click **Code > Codespaces > Create codespace on master**, then run these commands from the repository's root folder:
 
 ```bash
 cd Final
@@ -26,21 +28,10 @@ python verify_app.py
 SHINY_WEBSOCKET_ALLOWED_ORIGINS='http://localhost:8000' python -m shiny run --host 0.0.0.0 --port 8000 app.py
 ```
 
-4. Open **Ports** and open port **8000** in the browser. Keep the protocol set to **HTTP** and the port visibility set to **Private**. Sign in to GitHub if prompted; a private preview is accessible only to its Codespace owner. Keep the server running during the test.
-5. After testing, stop the server with Ctrl+C and stop the Codespace from the GitHub Codespaces dashboard. Closing a browser tab does not immediately stop the Codespace. Codespaces usage is subject to the account's available quota.
+Once the server starts, open the **8000** link under **Ports**. Keep the port set to **HTTP** and **Private**. GitHub may ask you to sign in before opening a private preview.
 
-### If the page loads but the charts keep spinning
+The extra setting in the last command fixes the connection issue we ran into in Codespaces, where the page opened but the charts kept loading.
 
-In our tested Codespace, the forwarding proxy changed the WebSocket origin to `http://localhost:8000`. Shiny rejected that connection with HTTP 403 until that exact origin was allowed. The launch command above includes the setting that resolved the issue. It applies only to that server process and leaves Shiny's origin validation enabled. Do not use a wildcard or turn origin checking off. If you change the port, update both `localhost:8000` and `--port 8000` to the same new port.
+Leave the terminal running while using the app. When you're done, press **Ctrl+C** and stop the Codespace from the GitHub Codespaces page.
 
-See [Posit's reverse-proxy guidance](https://docs.posit.co/announcements/posts/PSA-2026-0006.html) and [GitHub's port-forwarding instructions](https://docs.github.com/en/codespaces/developing-in-a-codespace/forwarding-ports-in-your-codespace).
-
-For local installation, data sources, model details, and limitations, see [Final/README.md](Final/README.md).
-
-## Assignment 6 submission
-
-The GitHub folder link is:
-
-https://github.com/sofia-verissimo/Team6_Project/tree/master/Final
-
-Use the repository folder link for Canvas, not localhost or a temporary Codespaces preview address. This personal repository is not the DATA 422 organization repository; confirm the submission location with the instructor.
+Local setup instructions, data sources, and more detail about the analysis are in [Final/README.md](Final/README.md).
